@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="description" content="MarkDevBrasil — desenvolvimento de software, Linux e cybersecurity.">
+  <title>MarkDevBrasil — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">M<span>_</span></span><span>MARK.DEV</span></a>
+    <nav class="nav" id="nav">
+      <a href="#work">01 / Projetos</a><a href="#about">02 / Sobre</a><a href="#stack">03 / Stack</a><a href="#contact">04 / Contato</a>
+    </nav>
+    <a class="availability" href="#contact"><i></i> Disponível para conexões</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-meta mono"><span>PORTFÓLIO PESSOAL / 2026</span><span>BRASIL · GMT−3</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse"></span> SOFTWARE DEVELOPMENT & CYBERSECURITY</p>
+          <h1>Construindo.<br><em>Entendendo.</em><br>Protegendo<span class="accent">.</span></h1>
+          <p class="hero-description">Sou Mark — estudante de Desenvolvimento de Sistemas, desenvolvedor em formação e entusiasta de cybersecurity. Gosto de entender como as coisas funcionam, do código ao sistema operacional.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explorar projetos <span>↘</span></a>
+            <a class="text-link" href="https://github.com/MarkDevBrasil" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+        <div class="terminal-card">
+          <div class="terminal-top"><div class="traffic"><b></b><b></b><b></b></div><span class="mono">mark@dev: ~</span><span class="terminal-live">● ONLINE</span></div>
+          <div class="terminal-body mono">
+            <p><span class="muted">┌──(</span><span class="green">mark㉿linux</span><span class="muted">)-[~]</span></p>
+            <p><span class="muted">└─$</span> whoami</p>
+            <p class="output">MarkDevBrasil</p>
+            <p><span class="muted">└─$</span> cat focus.txt</p>
+            <p class="output">software_development<br>cybersecurity<br>linux_and_networks</p>
+            <p><span class="muted">└─$</span> <span class="cursor"></span></p>
+          </div>
+          <div class="terminal-footer mono"><span>SESSION: ACTIVE</span><span>ENCRYPTION: N/A</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom mono"><span>SCROLL PARA EXPLORAR</span><span class="scroll-line"></span><span>01 — 04</span></div>
+    </section>
+
+    <section class="section-wrap work-section" id="work">
+      <div class="section-heading"><div><p class="eyebrow mono">01 / SELECTED WORK</p><h2>Projetos<span class="accent"> &</span><br>sistemas.</h2></div><p class="section-intro">Uma seleção de projetos, experimentos e estudos publicados no GitHub. Cada repositório representa uma etapa do meu aprendizado prático.</p></div>
+      <div class="project-list">
+        <a class="project featured" href="https://github.com/MarkDevBrasil/reaper-portscan" target="_blank" rel="noreferrer">
+          <div class="project-index mono">01 <span>PYTHON</span></div><div class="project-main"><h3>REAPER <span>PORT SCANNER</span></h3><p>Scanner de portas desenvolvido em Python como projeto de estudo de redes e programação com sockets.</p><div class="tags"><span>Python</span><span>Socket</span><span>Networking</span></div></div><span class="project-arrow">↗</span>
+        </a>
+        <a class="project" href="https://github.com/MarkDevBrasil/OSINT_MASTER" target="_blank" rel="noreferrer">
+          <div class="project-index mono">02 <span>BASH</span></div><div class="project-main"><h3>OSINT_MASTER</h3><p>Script em Bash voltado a estudos e automação de tarefas de OSINT.</p><div class="tags"><span>Shell</span><span>OSINT</span><span>Automation</span></div></div><span class="project-arrow">↗</span>
+        </a>
+        <a class="project" href="https://github.com/MarkDevBrasil/TCP_CLIENT" target="_blank" rel="noreferrer">
+          <div class="project-index mono">03 <span>PYTHON</span></div><div class="project-main"><h3>TCP_CLIENT</h3><p>Cliente TCP simples utilizando a biblioteca nativa socket do Python.</p><div class="tags"><span>Python</span><span>TCP</span><span>Socket</span></div></div><span class="project-arrow">↗</span>
+        </a>
+        <a class="project" href="https://github.com/MarkDevBrasil/UDP_CLIENT" target="_blank" rel="noreferrer">
+          <div class="project-index mono">04 <span>PYTHON</span></div><div class="project-main"><h3>UDP_CLIENT</h3><p>Implementação de um cliente UDP para explorar comunicação em redes.</p><div class="tags"><span>Python</span><span>UDP</span><span>Networking</span></div></div><span class="project-arrow">↗</span>
+        </a>
+        <a class="project" href="https://github.com/MarkDevBrasil/CTF-OhSINT-PT-BR-" target="_blank" rel="noreferrer">
+          <div class="project-index mono">05 <span>WRITEUP</span></div><div class="project-main"><h3>CTF / OhSINT <span>PT-BR</span></h3><p>Write-up em português documentando o raciocínio e os aprendizados de um desafio do TryHackMe.</p><div class="tags"><span>CTF</span><span>OSINT</span><span>TryHackMe</span></div></div><span class="project-arrow">↗</span>
+        </a>
+      </div>
+      <a class="all-projects mono" href="https://github.com/MarkDevBrasil?tab=repositories" target="_blank" rel="noreferrer">VER TODOS OS REPOSITÓRIOS <span>↗</span></a>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-grid">
+        <div><p class="eyebrow mono">02 / WHOAMI</p><h2>Curiosidade<br>em <em>modo root.</em></h2></div>
+        <div class="about-copy"><p class="about-lead">Desenvolvimento é entender problemas. Segurança é aprender a questionar sistemas.</p><p>Atualmente estudo Desenvolvimento de Sistemas e aprofundo meus conhecimentos em programação, redes, Linux e segurança da informação. Meu foco é construir uma base técnica sólida por meio de projetos próprios, documentação e prática em laboratórios autorizados.</p><p>Este portfólio reúne parte dessa jornada — não como uma linha de chegada, mas como um registro contínuo de evolução.</p>
+          <div class="stats"><div><strong>15</strong><span>REPOSITÓRIOS<br>NO GITHUB*</span></div><div><strong>03</strong><span>ÁREAS DE<br>INTERESSE</span></div><div><strong>∞</strong><span>COISAS PARA<br>APRENDER</span></div></div>
+          <small class="mono muted">*Quantidade exibida no perfil consultado; pode mudar com novos projetos.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap stack-section" id="stack">
+      <div class="section-heading"><div><p class="eyebrow mono">03 / TOOLKIT</p><h2>Ferramentas<br>de <em>trabalho.</em></h2></div><p class="section-intro">Tecnologias e áreas que fazem parte dos meus estudos e projetos. A lista evolui conforme novos conhecimentos entram em prática.</p></div>
+      <div class="stack-grid">
+        <div class="stack-card"><span class="mono stack-no">01 / CODE</span><h3>Desenvolvimento</h3><div class="stack-items"><span>Python</span><span>C</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div>
+        <div class="stack-card"><span class="mono stack-no">02 / SYSTEM</span><h3>Linux & sistemas</h3><div class="stack-items"><span>Linux</span><span>Terminal</span><span>Bash</span><span>Git</span><span>GitHub</span></div></div>
+        <div class="stack-card"><span class="mono stack-no">03 / SECURITY</span><h3>Cybersecurity</h3><div class="stack-items"><span>Redes</span><span>TCP/IP</span><span>OSINT</span><span>CTF</span><span>TryHackMe</span></div></div>
+      </div>
+      <div class="quote mono"><span>“</span> POWERED BY LINUX. BUILT WITH CURIOSITY. FOCUSED ON SECURITY. <span>”</span></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><p class="eyebrow mono">04 / GET IN TOUCH</p><h2>Vamos trocar<br><em>uma ideia?</em></h2><p>Aberto a conversas sobre tecnologia, desenvolvimento, projetos e aprendizado.</p><div class="contact-links"><a href="https://github.com/MarkDevBrasil" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/marco-ant%C3%B4nio-de-morais-gastaldi-119a6b3ba/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://tryhackme.com/p/markthestrawberryjuice" target="_blank" rel="noreferrer">TryHackMe <span>↗</span></a></div></div></section>
+  </main>
+  <footer class="footer mono"><a href="#home">MARK.DEV</a><span>FEITO COM CURIOSIDADE © 2026</span><a href="#home">VOLTAR AO TOPO ↑</a></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
